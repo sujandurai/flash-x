@@ -1,0 +1,11 @@
+# MPLAB X build and generated outputs
+build/
+dist/
+debug/
+.generated_files/
+queuelogs/
+nbproject/private/
+MPLABXLog.xml
+
+# Oversized raw binary image (64 MB padded dump; use gc00_bfm.bin and gc00_pfm.bin)
+slave_blink_gc00/blink_gc00.bin
